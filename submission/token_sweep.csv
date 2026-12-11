@@ -1,0 +1,5 @@
+max_pixels,visual_tokens,latency_ms,peak_memory_mb,pred_box_norm1000,iou_damage,box_survived,trace_id
+100352,90,2961.2,2875.9,"[11, 0, 997, 997]",0.3963,False,05bbfebd67434e21
+200704,182,3036.6,2901.4,"[17, 0, 997, 250]",0.5756,True,93dac6a0238144af
+401408,306,2905.4,2937.0,"[1, 0, 998, 998]",0.3916,False,5b8940cfe7994e59
+802816,306,2912.6,2937.0,"[1, 0, 998, 998]",0.3916,False,70b9d3267c954a8c
